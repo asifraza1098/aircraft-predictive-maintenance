@@ -1,0 +1,3 @@
+rule,cutoff,misses,false_alerts,cost
+Cycle,117.0,12,1007,1247
+Calibrated boosting,0.018827226793531923,6,344,464

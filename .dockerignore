@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.git/
+assets/*.joblib
+assets/*.txt
+engines.db
+assets/reference.csv

@@ -1,0 +1,13 @@
+family,candidate,parameters,cost,mae
+Random_Forest,Random_Forest_4,"{""max_depth"": null, ""min_samples_leaf"": 10}",48.41711503186977,23.308782740016206
+Random_Forest,Random_Forest_2,"{""max_depth"": 12, ""min_samples_leaf"": 10}",48.44231683525995,23.307985071195564
+Random_Forest,Random_Forest_1,"{""max_depth"": 12, ""min_samples_leaf"": 3}",48.912240204866116,23.519529640573158
+Random_Forest,Random_Forest_3,"{""max_depth"": null, ""min_samples_leaf"": 3}",48.99189282495667,23.562777965408138
+Ridge,Ridge_1,"{""alpha"": 0.1}",51.04149163239756,26.175388229826524
+Ridge,Ridge_2,"{""alpha"": 1.0}",51.04219835039519,26.17412768076095
+Ridge,Ridge_3,"{""alpha"": 10.0}",51.06831699236972,26.17273193249527
+Gradient_Boosting,Gradient_Boosting_3,"{""l2_regularization"": 10.0, ""max_leaf_nodes"": 15}",51.25308648376804,24.544436740836396
+Ridge,Ridge_4,"{""alpha"": 100.0}",51.338971786566105,26.219228029270035
+Gradient_Boosting,Gradient_Boosting_1,"{""l2_regularization"": 1.0, ""max_leaf_nodes"": 15}",51.43819735098222,24.586841198258366
+Gradient_Boosting,Gradient_Boosting_4,"{""l2_regularization"": 10.0, ""max_leaf_nodes"": 31}",51.862987792097464,24.710380741512953
+Gradient_Boosting,Gradient_Boosting_2,"{""l2_regularization"": 1.0, ""max_leaf_nodes"": 31}",52.04978132648046,24.791292035784455

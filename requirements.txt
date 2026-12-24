@@ -1,0 +1,12 @@
+streamlit==1.69.0
+pandas>=2.2.3,<3
+numpy==2.3.5
+scikit-learn==1.7.2
+scipy>=1.15,<1.18
+joblib>=1.5.2,<1.6
+threadpoolctl>=3.5
+fastapi==0.141.1
+uvicorn>=0.35
+httpx==0.28.1
+plotly>=6,<7
+matplotlib>=3.9
